@@ -53,5 +53,14 @@ const cartes = [
     event: 'Crab Survivor #02 - La Revanche',
     date: '29 novembre 2026',
     image: 'images/sg-006.png'
+  },
+  {
+    id: 'SG-007',
+    name: 'Gougoune',
+    rarity: 'Peu commune',
+    collection: 'Frozen Fails',
+    event: 'Crab Survivor #02 - La Revanche',
+    date: '29 novembre 2026',
+    image: 'images/sg-007.png'
   }
 ];
