@@ -1,3 +1,4 @@
+
 const cartes = [
   {
     id: 'SG-001',
@@ -16,5 +17,23 @@ const cartes = [
     event: 'Crab Survivor',
     date: '28 novembre 2026',
     image: 'images/sg-002.png'
+  },
+  {
+    id: 'SG-003',
+    name: 'BULL27400',
+    rarity: 'Peu commune',
+    collection: 'Shark Games',
+    event: 'Crab Survivor',
+    date: '28 novembre 2026',
+    image: 'images/sg-003.png'
+  },
+  {
+    id: 'SG-004',
+    name: 'Shark_Sly',
+    rarity: 'Commune',
+    collection: 'Shark Games',
+    event: 'Crab Survivor',
+    date: '28 novembre 2026',
+    image: 'images/sg-004.png'
   }
 ];
