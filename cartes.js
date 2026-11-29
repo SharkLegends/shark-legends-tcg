@@ -35,5 +35,14 @@ const cartes = [
     event: 'Crab Survivor',
     date: '28 novembre 2026',
     image: 'images/sg-004.png'
+  },
+  {
+    id: 'SG-005',
+    name: 'Shisui',
+    rarity: 'Légendaire',
+    collection: 'Champions',
+    event: 'Crab Survivor #02 - La Revanche',
+    date: '29 novembre 2026',
+    image: 'images/sg-005.png'
   }
 ];
