@@ -71,5 +71,14 @@ const cartes = [
     event: 'Crab Survivor #02 - La Revanche',
     date: '29 novembre 2026',
     image: 'images/sg-008.png'
+  },
+  {
+    id: 'SG-009',
+    name: 'La famille Crab Survivor',
+    rarity: 'Épique',
+    collection: 'Shark Games',
+    event: 'Crab Survivor #02 - La Revanche',
+    date: '29 novembre 2026',
+    image: 'images/sg-009.png'
   }
 ];
