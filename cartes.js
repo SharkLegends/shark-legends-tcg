@@ -44,5 +44,14 @@ const cartes = [
     event: 'Crab Survivor #02 - La Revanche',
     date: '29 novembre 2026',
     image: 'images/sg-005.png'
+  },
+  {
+    id: 'SG-006',
+    name: 'Lulu X2',
+    rarity: 'Peu commune',
+    collection: 'Shark Games',
+    event: 'Crab Survivor #02 - La Revanche',
+    date: '29 novembre 2026',
+    image: 'images/sg-006.png'
   }
 ];
